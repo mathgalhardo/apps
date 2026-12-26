@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Samy LashDesigner</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="Extensão de cílios em Araçatuba, SP, com a Samy LashDesigner. Volume brasileiro, volume egípcio e fox eyes, a partir de R$ 120. Agende pelo WhatsApp.">
+<meta name="theme-color" content="#0b0b0c">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,500;6..96,600&family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0b0b0c;--ink:#f6f5f8;--soft:#b3b0bc;--card:#151418;--line:#2c2a33;--ac:#b79cff;--on:#120c22;--pale:#e6dcff;--d:"Bodoni Moda",Didot,Georgia,serif;color-scheme:dark}
+*{box-sizing:border-box;margin:0}[hidden]{display:none!important}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--ink);font:400 17px/1.55 Geist,system-ui,sans-serif;padding-bottom:calc(96px + env(safe-area-inset-bottom))}
+.w{max-width:1040px;margin:0 auto;padding:0 22px}
+h1,h2{font-family:var(--d);font-weight:500;text-wrap:balance}
+h1{font-size:clamp(84px,27vw,148px);line-height:.86;letter-spacing:-.045em;margin-left:-.03em}
+h2{font-size:38px;line-height:1.08;letter-spacing:-.025em}
+h3{font-size:18px;font-weight:600;letter-spacing:-.01em}
+section{padding-top:72px}
+/* abertura */
+.top{background:radial-gradient(90% 50% at 50% 56%,#30284a,#0b0b0c);padding:calc(36px + env(safe-area-inset-top)) 0 8px}
+.role{font-size:18px;font-weight:500;color:var(--ac);margin-top:20px}
+.lead{color:var(--soft);margin-top:2px}
+#eye{display:block;width:calc(100% + 20px);margin:22px -10px 6px;overflow:visible}
+.ef{display:grid;grid-template-columns:repeat(3,1fr);gap:3px;background:#1b1822;border:1px solid #342e44;border-radius:17px;padding:4px}
+.ef button{font:500 15px Geist,system-ui,sans-serif;color:#cbc7d6;background:none;border:0;border-radius:12px;min-height:46px;padding:0;cursor:pointer}
+.ef button[aria-pressed=true]{background:var(--ac);color:var(--on);font-weight:600}
+.perg{font-weight:500;margin-bottom:10px}
+#efT{color:var(--soft);min-height:3.1em;margin-top:12px}
+/* catalogo */
+.cat{list-style:none;padding:0;margin-top:22px;display:grid;gap:44px}
+.cat img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:18px;display:block;background:var(--card)}
+.cat h3{font:500 29px/1.15 var(--d);letter-spacing:-.02em;margin-top:18px}.cat p{color:var(--soft);margin-top:6px}
+dl div{display:flex;justify-content:space-between;gap:16px;align-items:baseline;padding:11px 0;border-top:1px solid var(--line)}
+.cat dl{margin-top:14px}dt{color:var(--soft)}dd{margin:0;font-weight:600;font-variant-numeric:tabular-nums}
+.cat dl div:first-child dt{color:var(--ink)}.cat dl div:first-child dd{color:var(--ac);font-size:21px}
+.rt{font:500 29px/1.15 var(--d);letter-spacing:-.02em;margin:48px 0 10px}.rem{margin-bottom:26px}.pag{color:var(--soft)}
+.mais{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:64px;margin-top:14px;padding:12px 20px;border:1px solid #4a3f69;border-radius:16px;color:var(--ink);font-weight:500;text-decoration:none}
+.mais svg{width:26px;height:26px;color:var(--ac);flex:none}.mais span{flex:1;line-height:1.35}.mais small{display:block;color:var(--soft);font-size:15px;font-weight:400;overflow-wrap:anywhere}
+/* galeria */
+.gal{list-style:none;padding:0;margin:22px 0 24px;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.gal button{display:block;width:100%;padding:0;border:0;background:var(--card);border-radius:14px;overflow:hidden;cursor:pointer}
+.gal img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover}
+#ver{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;border:0;padding:0;background:#0b0b0c;color:var(--ink);overflow:hidden}
+#ver::backdrop{background:#0b0b0c}
+.fita{display:flex;height:100%;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior:contain}.fita::-webkit-scrollbar{display:none}
+.fita div{flex:0 0 100%;scroll-snap-align:center;scroll-snap-stop:always;display:grid;place-items:center;padding:calc(76px + env(safe-area-inset-top)) 0 calc(92px + env(safe-area-inset-bottom))}
+.fita img{display:block;width:100%;height:100%;min-height:0;object-fit:contain}
+.vb{position:absolute;display:grid;place-items:center;width:52px;height:52px;border:0;border-radius:26px;background:#25222e;color:var(--ink);cursor:pointer}
+.vb svg{width:24px;height:24px}.vb:disabled{opacity:.35;cursor:default}
+#vx{top:calc(12px + env(safe-area-inset-top));right:14px}#va,#vp{bottom:calc(20px + env(safe-area-inset-bottom))}#va{left:22px}#vp{right:22px}
+#vn{position:absolute;left:80px;right:80px;bottom:calc(20px + env(safe-area-inset-bottom));line-height:52px;text-align:center;color:var(--soft);font-variant-numeric:tabular-nums}
+.intro{color:var(--soft);margin-top:12px}
+.res{list-style:none;padding:0;margin-top:14px}.res li{display:flex;gap:14px;align-items:center;padding:13px 0;border-bottom:1px solid var(--line)}.res li:last-child{border:0}
+.res li::before{content:"";width:14px;height:2px;background:var(--ac);flex:none}
+.fim{text-align:center;padding-top:80px}.fim h2{font-size:44px;color:var(--pale)}.fim p{color:var(--soft);margin-top:12px;font-size:18px}
+/* sobre */
+.sb{display:grid;grid-template-columns:120px 1fr;gap:20px;align-items:center;margin-top:20px}.sb img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:14px}.sb p{color:var(--soft)}
+/* duvidas */
+.fq{margin-top:12px}
+details{border-bottom:1px solid var(--line)}details:last-child{border:0}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:16px;align-items:center;min-height:62px;font-weight:500}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"";width:9px;height:9px;flex:none;border:solid var(--ac);border-width:0 2px 2px 0;transform:rotate(45deg) translate(-2px,-2px);margin-right:4px}
+details[open] summary::after{transform:rotate(225deg) translate(-2px,-2px)}
+details p+p{margin-top:-8px}details p,details ul{color:var(--soft);padding-bottom:20px}details ul{padding-left:20px}details li{padding:3px 0}details li::marker{color:var(--ac)}
+footer{margin-top:64px;padding:26px 0;border-top:1px solid var(--line);color:var(--soft);font-size:16px}
+footer b{display:block;font:500 27px/1.2 var(--d);color:var(--ink);letter-spacing:-.02em;margin-bottom:4px}
+footer a{color:var(--ac);display:inline-block;padding:10px 0}
+/* botao fixo */
+.bar{position:fixed;inset:auto 0 0;z-index:5;padding:28px 18px calc(14px + env(safe-area-inset-bottom));background:linear-gradient(transparent,#0b0b0c 48%);pointer-events:none}
+.bar a{pointer-events:auto;max-width:440px;margin:0 auto;display:flex;align-items:center;justify-content:center;gap:10px;min-height:58px;border-radius:29px;background:var(--ac);color:var(--on);font-weight:600;font-size:18px;text-decoration:none}
+.bar a:active{transform:scale(.985)}.bar svg{width:23px;height:23px;flex:none}
+:focus-visible{outline:3px solid #fff;outline-offset:3px}
+#av{position:fixed;left:18px;right:18px;bottom:calc(94px + env(safe-area-inset-bottom));max-width:440px;margin:auto;background:#fff;color:#111;border-radius:14px;padding:14px 18px;z-index:6}
+@media(min-width:820px){
+ .top{padding:72px 0 24px}.top .w{display:grid;grid-template-columns:1fr 1.1fr;column-gap:64px;align-items:center}
+ .role{margin-top:40px}h2{font-size:48px}section{padding-top:104px}
+ .cat{grid-template-columns:repeat(3,1fr);gap:36px}.rem,.res{max-width:560px}.fim h2{font-size:64px}
+ .gal{grid-template-columns:repeat(5,1fr);gap:14px}
+ .fq,.sb{max-width:720px}.mais{max-width:440px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="top"><div class="w">
+  <div><h1>Samy</h1><p class="role">Lash designer em Araçatuba, SP</p><p class="lead">Realçando sua beleza fio a fio.</p></div>
+  <div><svg id="eye" viewBox="0 20 360 172" role="img" aria-label="Desenho de cílios no modelo escolhido"></svg>
+  <p class="perg" id="pg">Qual modelo combina com você?</p>
+  <div class="ef" role="group" aria-labelledby="pg"></div>
+  <p id="efT" aria-live="polite"></p></div>
+</div></header>
+
+<main class="w">
+  <section style="padding-top:44px"><h2>Modelos e preços</h2><ul class="cat">
+    <li><img src="fotos/brasileiro.jpg" width="880" height="660" alt="Olho com volume brasileiro feito pela Samy"><h3>Volume brasileiro</h3><p>Para quem busca um olhar mais preenchido, definido e marcante. Volume na medida certa, com acabamento elegante e sem perder a naturalidade.</p>
+      <dl><div><dt>Aplicação</dt><dd>R$&nbsp;120</dd></div><div><dt>Manutenção</dt><dd>R$&nbsp;90</dd></div></dl></li>
+    <li><img src="fotos/egipcio.jpg" width="600" height="450" alt="Olho com volume egípcio feito pela Samy" loading="lazy"><h3>Volume egípcio</h3><p>Para quem ama um olhar intenso e cheio de personalidade. Bastante volume e definição, com os cílios mais encorpados.</p>
+      <dl><div><dt>Aplicação</dt><dd>R$&nbsp;130</dd></div><div><dt>Manutenção</dt><dd>R$&nbsp;90</dd></div></dl></li>
+    <li><img src="fotos/fox-eyes.jpg" width="880" height="660" alt="Olho com volume fox eyes feito pela Samy" loading="lazy"><h3>Volume fox eyes</h3><p>Para quem busca um olhar alongado, elegante e marcante. A curvatura cria um efeito delicado de olhar de gatinho.</p>
+      <dl><div><dt>Aplicação</dt><dd>R$&nbsp;150</dd></div><div><dt>Manutenção</dt><dd>R$&nbsp;100</dd></div></dl></li>
+  </ul>
+    <h3 class="rt">Remoção</h3><dl class="rem"><div><dt>Do meu procedimento</dt><dd>R$&nbsp;30</dd></div><div><dt>De outro profissional</dt><dd>R$&nbsp;40</dd></div></dl>
+    <h3 class="rt">Formas de pagamento</h3><p class="pag">Pix, cartão de crédito, cartão de débito ou dinheiro.</p></section>
+
+  <section><h2>Meus trabalhos</h2><p class="intro">Toque em uma foto para ver de perto.</p><ul class="gal">
+    <li><button type="button"><img src="fotos/trabalho-01.jpg" width="448" height="560" alt="Rosto de cliente sorrindo com extensão de cílios" loading="lazy"></button></li>
+    <li><button type="button"><img src="fotos/trabalho-02.jpg" width="804" height="1005" alt="Olho de perto com extensão de cílios definida" loading="lazy"></button></li>
+    <li><button type="button"><img src="fotos/trabalho-03.jpg" width="608" height="760" alt="Olho de perto com extensão de cílios cheia e curvada" loading="lazy"></button></li>
+    <li><button type="button"><img src="fotos/trabalho-04.jpg" width="608" height="760" alt="Rosto de cliente de cabelo cacheado com extensão de cílios" loading="lazy"></button></li>
+    <li><button type="button"><img src="fotos/trabalho-05.jpg" width="664" height="830" alt="Rosto de cliente de olhos verdes com extensão de cílios" loading="lazy"></button></li>
+    <li><button type="button"><img src="fotos/trabalho-06.jpg" width="696" height="870" alt="Olho de perto com cílios longos no canto de fora" loading="lazy"></button></li>
+    <li><button type="button"><img src="fotos/trabalho-07.jpg" width="496" height="620" alt="Olho de perto com extensão de cílios volumosa" loading="lazy"></button></li>
+    <li><button type="button"><img src="fotos/trabalho-08.jpg" width="612" height="765" alt="Rosto de cliente maquiada com extensão de cílios" loading="lazy"></button></li>
+    <li><button type="button"><img src="fotos/trabalho-09.jpg" width="900" height="1125" alt="Rosto de cliente com cílios volumosos e curvados" loading="lazy"></button></li>
+    <li><button type="button"><img src="fotos/trabalho-10.jpg" width="716" height="895" alt="Cliente de olhos verdes com cílios bem marcados" loading="lazy"></button></li>
+  </ul>
+    <a class="mais" data-ig hidden target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.800" aria-hidden="true"><rect x="3.500" y="3.500" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="16.800" cy="7.200" r=".6" fill="currentColor"/></svg><span>Ver mais trabalhos no Instagram<small></small></span></a></section>
+
+  <section><h2>Quando não posso atender</h2><p class="intro">Para a segurança dos seus olhos, o procedimento não é feito em caso de:</p><ul class="res">
+    <li>Tratamento de quimioterapia</li><li>Conjuntivite, blefarite ou terçol</li><li>Gravidez sem autorização do obstetra</li><li>Cirurgia recente nos olhos</li></ul></section>
+
+  <section id="sobre" hidden><h2>Quem atende você</h2><div class="sb"><img src="fotos/samy.jpg" alt="Samy, lash designer" onerror="this.parentNode.style.display='block';this.remove()"><p></p></div></section>
+
+  <section><h2>Cuidados e dúvidas</h2><div class="fq">
+    <details><summary>Como me preparo para o dia?</summary><ul><li>Venha sem maquiagem nos olhos.</li><li>Se usa lentes de contato, traga o estojo para tirá-las.</li><li>Conte se tem alergia ou algum problema nos olhos.</li><li>Se está grávida, traga a autorização do obstetra.</li></ul></details>
+    <details><summary>Como cuidar depois?</summary><ul><li>Não molhe os cílios nas primeiras 24 horas.</li><li>Evite produtos oleosos perto dos olhos.</li><li>Penteie todos os dias e não puxe os fios.</li><li>Se sentir ardência ou notar vermelhidão, me avise e procure um médico.</li></ul></details>
+    <details><summary>A aplicação dói?</summary><p>Não costuma doer. Você fica deitada, de olhos fechados. Se algo incomodar, é só avisar na hora.</p></details>
+    <details><summary>Como funciona a manutenção?</summary><p>Ela repõe as extensões que caíram junto com o ciclo dos fios naturais. Eu retiro os fios crescidos ou fora do lugar e aplico novos, sem precisar tirar tudo.</p><p>Geralmente é indicada a cada 15 a 21 dias, conforme o crescimento e a retenção de cada cliente. É importante ainda ter uma boa quantidade de extensões. Se restarem poucas, pode ser preciso fazer uma nova aplicação.</p></details>
+    <details><summary>Posso usar rímel?</summary><p>Com extensão, o melhor é não usar. O rímel pesa nos fios e dificulta a limpeza.</p></details>
+  </div></section>
+  <section class="fim"><h2>Vamos melhorar sua autoestima?</h2><p>Seu olhar merece esse investimento.</p></section>
+  <footer><b>Samy LashDesigner</b><p>Araçatuba, SP</p><a data-ig hidden target="_blank" rel="noopener"></a></footer>
+</main>
+
+<div class="bar"><a id="wa" href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.500 20.500l1.300-4.500A8.500 8.500 0 1 1 8 19.200z"/><path d="M9 8.700c0 3.500 2.800 6.300 6.300 6.300l.7-1.800-2-1-1 .9a5 5 0 0 1-2.100-2.100l.9-1-1-2z"/></svg>Agendar pelo WhatsApp</a></div>
+<dialog id="ver" aria-label="Fotos dos trabalhos"><div class="fita"></div>
+  <button type="button" class="vb" id="va" aria-label="Foto anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><p id="vn" aria-live="polite"></p>
+  <button type="button" class="vb" id="vp" aria-label="Próxima foto"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+  <button type="button" class="vb" id="vx" aria-label="Fechar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></dialog>
+<div id="av" role="status" hidden></div>
+
+<script>
+/* ===== DADOS PARA PREENCHER ===== */
+const WHATS='5518988159173';      // só números, com 55 e DDD. Exemplo: 5511999999999
+const INSTAGRAM='samylashdesignerr_';  // sem o @
+const SOBRE='';      // texto sobre a Samy. Vazio, a parte "Quem atende você" não aparece
+
+/* z: comprimento do canto de dentro ao de fora | n: quantidade | k: pontas por fio | ab: abertura | g: grossura */
+const EF={
+  Brasileiro:{nome:'volume brasileiro',z:[8,10,11.500,11,9.500],n:21,k:2,ab:11,g:1.400,tx:'Fios em Y: cada um abre em duas pontas. Volume leve.'},
+  'Egípcio':{nome:'volume egípcio',z:[8.500,10.500,12.500,12,10],n:25,k:3,ab:9,g:1.500,tx:'Fios em W: cada um abre em três pontas. Olhar mais cheio.'},
+  'Fox eyes':{nome:'volume fox eyes',z:[6.500,7.500,9,11,12.500],n:36,k:1,ab:0,g:1.500,tilt:5,tx:'Curto no canto de dentro e longo no de fora. Olhar puxado.'}};
+const $=i=>document.getElementById(i),calmo=matchMedia('(prefers-reduced-motion:reduce)').matches;
+let raf;
+const pt=t=>[(1-t)**2*74+2*t*(1-t)*170+t*t*266,(1-t)**2*52+2*t*(1-t)*134+t*t*52];
+function fio(t,l,da,g,cor){const[x,y]=pt(t),a=(90-(t-.5)*104+da)*Math.PI/180,s=(t-.5)*2,f=n=>n.toFixed(1),
+  cx=x+Math.cos(a)*l*.6,cy=y+Math.sin(a)*l*.66,ex=x+Math.cos(a)*l+s*l*.2,ey=y+Math.sin(a)*l*.86-Math.abs(s)*l*.16,m=g*.6;
+  return`<path d="M${f(x-g)} ${f(y)}Q${f(cx-m)} ${f(cy)} ${f(ex)} ${f(ey)}Q${f(cx+m)} ${f(cy)} ${f(x+g)} ${f(y)}Z" fill="${cor}"/>`}
+function desenha(m,p){let o='';const mm=t=>{const q=t*4,i=Math.min(3,q|0);return m.z[i]+(m.z[i+1]-m.z[i])*(q-i)};
+  for(let i=0;i<m.n;i++){const t=.03+i/(m.n-1)*.94,l=Math.max(0,mm(t)-4.500)*11.500*p,c=i%2?'#b79cff':'#e4daff';
+    for(let j=0;j<m.k;j++){const d=j-(m.k-1)/2;o+=fio(t,l*(m.k===3&&d?.9:m.k===1&&i%2?.86:1),d*m.ab-(m.tilt||0)*t,m.g,c)}}
+  return o+'<path d="M74 52Q170 134 266 52" fill="none" stroke="#f6f5f8" stroke-width="5" stroke-linecap="round"/>'}
+function vai(m){cancelAnimationFrame(raf);const e=$('eye');if(calmo){e.innerHTML=desenha(m,1);return}const t0=performance.now();(function f(n){const p=Math.min(1,Math.max(0,(n-t0)/650));e.innerHTML=desenha(m,.25+.75*(1-(1-p)**4));if(p<1)raf=requestAnimationFrame(f)})(t0)}
+const msg=x=>{if(WHATS)$('wa').href='https://wa.me/'+WHATS+'?text='+encodeURIComponent('Oi, Samy! Vi seu site e quero agendar um horário.'+x)};
+function escolhe(n,toque){const m=EF[n];document.querySelectorAll('.ef button').forEach(b=>b.setAttribute('aria-pressed',b.textContent===n));$('efT').textContent=m.tx;vai(m);if(toque)msg(` Gostei do ${m.nome}.`)}
+document.querySelector('.ef').innerHTML=Object.keys(EF).map(n=>`<button type="button">${n}</button>`).join('');
+document.querySelector('.ef').onclick=e=>{if(e.target.tagName==='BUTTON')escolhe(e.target.textContent,true)};
+$('wa').onclick=e=>{if(WHATS)return;e.preventDefault();$('av').textContent='Falta colocar o número do WhatsApp da Samy.';$('av').hidden=false;setTimeout(()=>$('av').hidden=true,3500)};
+if(INSTAGRAM)document.querySelectorAll('[data-ig]').forEach(a=>{a.hidden=false;a.href='https://www.instagram.com/'+INSTAGRAM+'/';(a.querySelector('small')||a).textContent='@'+INSTAGRAM});
+if(SOBRE){$('sobre').hidden=false;$('sobre').querySelector('p').textContent=SOBRE}
+/* galeria: toca para abrir, arrasta para passar */
+const ver=$('ver'),fita=ver.querySelector('.fita'),gal=[...document.querySelectorAll('.gal button')];let vi=0;
+const conta=()=>{vi=Math.max(0,Math.min(gal.length-1,Math.round(fita.scrollLeft/(fita.clientWidth||1))));$('vn').textContent=`${vi+1} de ${gal.length}`;$('va').disabled=vi===0;$('vp').disabled=vi===gal.length-1};
+const passa=(n,b)=>fita.scrollTo({left:n*fita.clientWidth,behavior:b||(calmo?'instant':'smooth')});
+gal.forEach((b,i)=>b.onclick=()=>{if(!fita.children.length)gal.forEach(g=>{const o=g.firstElementChild,d=document.createElement('div'),m=new Image;m.src=o.src;m.alt=o.alt;d.append(m);fita.append(d)});
+  document.documentElement.style.overflow='hidden';ver.showModal();passa(i,'instant');conta()});
+fita.onscroll=conta;$('va').onclick=()=>passa(vi-1);$('vp').onclick=()=>passa(vi+1);$('vx').onclick=()=>{ver.close();solta()};
+ver.onkeydown=e=>{const d={ArrowLeft:-1,ArrowRight:1}[e.key];if(d){e.preventDefault();passa(vi+d)}};
+function solta(){document.documentElement.style.overflow='';gal[vi].focus({preventScroll:true})}ver.onclose=()=>{if(!ver.open)solta()};
+msg('');escolhe('Brasileiro');
+</script>
+</body>
+</html>
