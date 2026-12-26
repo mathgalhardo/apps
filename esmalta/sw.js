@@ -1,5 +1,5 @@
 // Guarda o app para abrir sem internet. Os dados das clientes nao passam por aqui.
-const C='esmalta-v1',FONT='https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@600;700&display=swap';
+const C='esmalta-v2',FONT='https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@600;700&display=swap';
 self.addEventListener('install',e=>e.waitUntil((async()=>{const c=await caches.open(C);await c.addAll(['./','manifest.webmanifest','icon-180.png','icon-192.png','icon-512.png']);
   try{const r=await fetch(FONT);if(r.ok){const css=await r.clone().text();await c.put(FONT,r);await Promise.all([...css.matchAll(/url\((https:[^)]+)\)/g)].map(m=>c.add(m[1])))}}catch{}
   self.skipWaiting()})()));
